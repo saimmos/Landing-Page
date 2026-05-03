@@ -1,0 +1,101 @@
+.button_section1{
+    width: 30%;
+    height: 8vh;
+    background-color: #000000;
+    color: white;
+    font-size: 1.7rem;
+    border-radius: 0.5rem;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.button_section1:hover{
+    background-color: #3c58f7;
+    transform: scale(1.05);
+}
+
+.section1 {
+    width: 100%;
+    height: 120vh;
+    border-radius: 2rem;
+    background-color: #552479;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    position: relative;
+
+    
+    
+}
+
+.texto_inicial {
+    font-size: 6rem;
+    width: 57%;
+    text-align: center;
+    font-weight: bolder;
+
+}
+
+.p_section1 {
+    width: 50%;
+    text-align: center;
+    font-size: 2.2rem;
+    font-weight: 500;
+}
+
+
+.img_section1 {
+    background-image: url("../img/pngwing.com.webp");
+    background-repeat: no-repeat;
+    background-position: right center;
+    background-size: contain;
+    position: relative;
+
+}
+
+@media(max-width: 900px){
+    .texto_inicial {
+        font-size: 4rem;
+        width: 80%;
+    }
+
+    .p_section1 {
+        width: 80%;
+        font-size: 1.5rem;
+
+    }
+
+        .button_section1{
+    width: 50%;
+    height: 6vh;
+  
+    font-size: 1.7rem;
+   
+    
+}
+
+}
+@media (max-width: 700px){
+    .texto_inicial {
+        font-size: 2.5rem;
+        width: 80%;
+    }
+
+    .p_section1 {
+        width: 80%;
+        font-size: 1.2rem;
+
+    }
+
+        .button_section1{
+    width: 70%;
+    height: 6vh;
+  
+    font-size: 1.7rem;
+   
+    
+}
+
+}
